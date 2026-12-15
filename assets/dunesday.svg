@@ -5,7 +5,7 @@
  <linearGradient id="dune" x2=".7" y2="1"><stop stop-color="#b16a37"/><stop offset="1" stop-color="#27150e"/></linearGradient>
  <linearGradient id="metal" x2="1" y2="1"><stop stop-color="#a7b9a7"/><stop offset=".48" stop-color="#334b40"/><stop offset="1" stop-color="#0c1b15"/></linearGradient>
  <linearGradient id="accent"><stop stop-color="#e9a05e"/><stop offset=".5" stop-color="#f4dfbd"/><stop offset="1" stop-color="#71c696"/></linearGradient>
- <radialGradient id="halo"><stop offset=".55" stop-color="#f6a65c" stop-opacity="0"/><stop offset=".74" stop-color="#df9650" stop-opacity=".55"/><stop offset="1" stop-color="#e4a263" stop-opacity="0"/></radialGradient>
+ <radialGradient id="halo"><stop offset=".55" stop-color="#f6a65c" stop-opacity="0"/><stop offset=".74" stop-color="#df9650" stop-opacity=".38"/><stop offset="1" stop-color="#e4a263" stop-opacity="0"/></radialGradient>
  <pattern id="lines" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H5" stroke="#fff" stroke-opacity=".022"/></pattern>
  <clipPath id="clip"><rect width="1200" height="410" rx="12"/></clipPath>
 </defs>
@@ -19,7 +19,7 @@
 <path d="M0 299 Q155 209 305 281 T600 297 V410 H0Z" fill="url(#dune)"/>
 <path d="M0 366 Q235 265 446 336 T734 352 V410 H0Z" fill="#1e150e"/>
 <path d="M1200 181 L1111 203 L1111 164 L1047 164 L1047 223 L975 202 L975 142 L917 142 L917 280 L837 258 L837 410 H1200Z" fill="#102c22" stroke="#345743" stroke-width="1"/>
-<g transform="translate(925 58)" opacity=".68">
+<g transform="translate(925 58)" opacity=".92">
 <path d="M0 148 L26 45 L85 2 L144 45 L170 148 L140 203 L85 241 L30 203Z" fill="#10291d" stroke="#557c64" stroke-width="1.5"/>
 <path d="M40 65 L85 40 L130 65 L143 145 L121 193 L85 211 L49 193 L27 145Z" fill="url(#metal)" stroke="#8b9d8c" stroke-width="1.2"/>
 <path d="M40 94 L75 109 L68 126 L42 116Z M130 94 L95 109 L102 126 L128 116Z" fill="#07100b"/>
@@ -35,11 +35,11 @@
 <rect x="260" y="113" width="680" height="166" rx="3" fill="#0b100d" opacity=".55"/>
 <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
 <text x="600" y="57" fill="#e5cba3" font-size="12" letter-spacing="6">ARRAKIS / LATVERIA</text>
-<text x="600" y="137" fill="#d9cbb5" font-size="13" letter-spacing="5">A PROFILE IN TWO WORLDS</text>
-<text x="600" y="207" fill="#f4e8d3" font-size="78" font-weight="700" letter-spacing="12">AXRBRUH</text>
+
+<text x="600" y="207" fill="#f4e8d3" font-size="82" font-weight="700" letter-spacing="16">AXRBRUH</text>
 <path d="M360 226 H840" stroke="url(#accent)" stroke-width="2"/>
 <text x="600" y="251" fill="url(#accent)" font-size="15" letter-spacing="6">D U N E S D A Y</text>
-<text x="600" y="322" fill="#d9cbb5" font-size="12" letter-spacing="4">THE FUTURE IS NOT WRITTEN. IT IS BUILT.</text>
-<text x="600" y="363" fill="#b8a58e" font-size="10" letter-spacing="3">18 . XII . 2026  /  COMPUTER SCIENCE  /  SYSTEM ONLINE</text>
+
+<text x="600" y="363" fill="#b8a58e" font-size="11" letter-spacing="5">18 . XII . 2026</text>
 </g>
 </g></svg>
