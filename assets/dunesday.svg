@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="410" viewBox="0 0 1200 410" role="img" aria-labelledby="title desc">
+<title id="title">AXRBRUH — Dunesday</title><desc id="desc">A cinematic desert meets a green metallic dystopia beneath an eclipsed sun.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="0"><stop stop-color="#260f08"/><stop offset=".43" stop-color="#100e0a"/><stop offset="1" stop-color="#071d15"/></linearGradient>
+ <linearGradient id="dune" x2=".7" y2="1"><stop stop-color="#b16a37"/><stop offset="1" stop-color="#27150e"/></linearGradient>
+ <linearGradient id="metal" x2="1" y2="1"><stop stop-color="#a7b9a7"/><stop offset=".48" stop-color="#334b40"/><stop offset="1" stop-color="#0c1b15"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#e9a05e"/><stop offset=".5" stop-color="#f4dfbd"/><stop offset="1" stop-color="#71c696"/></linearGradient>
+ <radialGradient id="halo"><stop offset=".55" stop-color="#f6a65c" stop-opacity="0"/><stop offset=".74" stop-color="#df9650" stop-opacity=".55"/><stop offset="1" stop-color="#e4a263" stop-opacity="0"/></radialGradient>
+ <pattern id="lines" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H5" stroke="#fff" stroke-opacity=".022"/></pattern>
+ <clipPath id="clip"><rect width="1200" height="410" rx="12"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="410" fill="url(#bg)"/>
+<circle cx="600" cy="155" r="174" fill="url(#halo)"/>
+<circle cx="600" cy="155" r="108" fill="#0a100d" stroke="#d9a86a" stroke-width="1.3"/>
+<path d="M600 47 A108 108 0 0 1 600 263" fill="none" stroke="#67b58a" stroke-width="2.2"/>
+<g fill="#e6b78e" opacity=".55"><circle cx="43" cy="19" r="1.3"/><circle cx="180" cy="86" r="0.55"/><circle cx="317" cy="153" r="0.55"/><circle cx="454" cy="220" r="0.55"/><circle cx="591" cy="50" r="0.55"/><circle cx="728" cy="117" r="1.3"/><circle cx="865" cy="184" r="0.55"/><circle cx="1002" cy="14" r="0.55"/><circle cx="1139" cy="81" r="0.55"/><circle cx="76" cy="148" r="0.55"/><circle cx="213" cy="215" r="1.3"/><circle cx="350" cy="45" r="0.55"/><circle cx="487" cy="112" r="0.55"/><circle cx="624" cy="179" r="0.55"/><circle cx="761" cy="9" r="0.55"/><circle cx="898" cy="76" r="1.3"/><circle cx="1035" cy="143" r="0.55"/><circle cx="1172" cy="210" r="0.55"/><circle cx="109" cy="40" r="0.55"/><circle cx="246" cy="107" r="0.55"/><circle cx="383" cy="174" r="1.3"/><circle cx="520" cy="4" r="0.55"/><circle cx="657" cy="71" r="0.55"/><circle cx="794" cy="138" r="0.55"/><circle cx="931" cy="205" r="0.55"/><circle cx="1068" cy="35" r="1.3"/><circle cx="5" cy="102" r="0.55"/><circle cx="142" cy="169" r="0.55"/><circle cx="279" cy="236" r="0.55"/><circle cx="416" cy="66" r="0.55"/><circle cx="553" cy="133" r="1.3"/><circle cx="690" cy="200" r="0.55"/><circle cx="827" cy="30" r="0.55"/><circle cx="964" cy="97" r="0.55"/><circle cx="1101" cy="164" r="0.55"/><circle cx="38" cy="231" r="1.3"/><circle cx="175" cy="61" r="0.55"/><circle cx="312" cy="128" r="0.55"/><circle cx="449" cy="195" r="0.55"/><circle cx="586" cy="25" r="0.55"/><circle cx="723" cy="92" r="1.3"/><circle cx="860" cy="159" r="0.55"/><circle cx="997" cy="226" r="0.55"/><circle cx="1134" cy="56" r="0.55"/><circle cx="71" cy="123" r="0.55"/><circle cx="208" cy="190" r="1.3"/><circle cx="345" cy="20" r="0.55"/><circle cx="482" cy="87" r="0.55"/><circle cx="619" cy="154" r="0.55"/><circle cx="756" cy="221" r="0.55"/><circle cx="893" cy="51" r="1.3"/><circle cx="1030" cy="118" r="0.55"/><circle cx="1167" cy="185" r="0.55"/><circle cx="104" cy="15" r="0.55"/><circle cx="241" cy="82" r="0.55"/><circle cx="378" cy="149" r="1.3"/><circle cx="515" cy="216" r="0.55"/><circle cx="652" cy="46" r="0.55"/><circle cx="789" cy="113" r="0.55"/><circle cx="926" cy="180" r="0.55"/><circle cx="1063" cy="10" r="1.3"/><circle cx="0" cy="77" r="0.55"/></g>
+<path d="M0 244 Q150 145 325 260 T600 280 V410 H0Z" fill="#58321c"/>
+<path d="M0 299 Q155 209 305 281 T600 297 V410 H0Z" fill="url(#dune)"/>
+<path d="M0 366 Q235 265 446 336 T734 352 V410 H0Z" fill="#1e150e"/>
+<path d="M1200 181 L1111 203 L1111 164 L1047 164 L1047 223 L975 202 L975 142 L917 142 L917 280 L837 258 L837 410 H1200Z" fill="#102c22" stroke="#345743" stroke-width="1"/>
+<g transform="translate(925 58)" opacity=".68">
+<path d="M0 148 L26 45 L85 2 L144 45 L170 148 L140 203 L85 241 L30 203Z" fill="#10291d" stroke="#557c64" stroke-width="1.5"/>
+<path d="M40 65 L85 40 L130 65 L143 145 L121 193 L85 211 L49 193 L27 145Z" fill="url(#metal)" stroke="#8b9d8c" stroke-width="1.2"/>
+<path d="M40 94 L75 109 L68 126 L42 116Z M130 94 L95 109 L102 126 L128 116Z" fill="#07100b"/>
+<path d="M44 108 L69 116 M126 108 L101 116" stroke="#a1ffb0" stroke-width="3"/>
+<path d="M85 90 L72 147 L98 147 Z" fill="#172820" stroke="#687c6c"/>
+<path d="M58 164 H112 L105 181 H65Z" fill="#08120d"/>
+<path d="M73 164 V180 M85 164 V180 M97 164 V180" stroke="#62786b" stroke-width="2"/>
+</g>
+<g transform="translate(113 183)" fill="#100e0c"><path d="M-27 114 L-18 49 L-7 30 L-8 11 Q0 -3 10 12 L12 30 L24 48 L38 114Z"/><path d="M-3 48 L-36 115 H-17 L8 64Z"/></g>
+<rect width="1200" height="410" fill="url(#lines)"/>
+<rect x="22" y="22" width="1156" height="366" rx="2" fill="none" stroke="url(#accent)" opacity=".38"/>
+<path d="M22 65V22H65 M1135 22H1178V65 M22 345V388H65 M1135 388H1178V345" fill="none" stroke="url(#accent)" stroke-width="2"/>
+<rect x="260" y="113" width="680" height="166" rx="3" fill="#0b100d" opacity=".55"/>
+<g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+<text x="600" y="57" fill="#e5cba3" font-size="12" letter-spacing="6">ARRAKIS / LATVERIA</text>
+<text x="600" y="137" fill="#d9cbb5" font-size="13" letter-spacing="5">A PROFILE IN TWO WORLDS</text>
+<text x="600" y="207" fill="#f4e8d3" font-size="78" font-weight="700" letter-spacing="12">AXRBRUH</text>
+<path d="M360 226 H840" stroke="url(#accent)" stroke-width="2"/>
+<text x="600" y="251" fill="url(#accent)" font-size="15" letter-spacing="6">D U N E S D A Y</text>
+<text x="600" y="322" fill="#d9cbb5" font-size="12" letter-spacing="4">THE FUTURE IS NOT WRITTEN. IT IS BUILT.</text>
+<text x="600" y="363" fill="#b8a58e" font-size="10" letter-spacing="3">18 . XII . 2026  /  COMPUTER SCIENCE  /  SYSTEM ONLINE</text>
+</g>
+</g></svg>
